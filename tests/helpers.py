@@ -65,3 +65,4 @@ def find_number(pattern_prefix, output):
 def last_number(output):
     numbers = re.findall(NUMBER, output)
     return float(numbers[-1]) if numbers else None
+

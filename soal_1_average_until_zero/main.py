@@ -8,6 +8,7 @@ jumlah = 0
 banyak_data = 0
 input_user = -1
 
+<<<<<<< HEAD
 while input_user != 0:
   input_user = int(input())
   jumlah += input_user
@@ -21,3 +22,19 @@ print(jumlah)
 print(banyak_data)
 rata_rata = jumlah / banyak_data
 print(rata_rata)
+=======
+jumlah = 0
+banyak_data = 0
+input_user = -1
+
+while input_user != 0:
+    input_user = int(input())
+    if input_user == 0 and banyak_data == 0:
+        print("no data")
+        break
+    jumlah += input_user
+    banyak_data += 1
+else:
+    rata_rata = jumlah / (banyak_data - 1)
+    print(f"average = {rata_rata}")
+>>>>>>> cc97ef4f2abb177a63a267866d02bf096f812a92

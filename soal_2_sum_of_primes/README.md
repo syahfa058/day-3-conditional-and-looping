@@ -1,4 +1,4 @@
-# Soal 4 - Jumlah Bilangan Prima dalam Sebuah Range
+# Soal 2 - Jumlah Bilangan Prima dalam Sebuah Range
 
 **Konsep:** validasi dengan `if`, `for` + `range()`, nested loop, `break`, `else` pada loop
 
