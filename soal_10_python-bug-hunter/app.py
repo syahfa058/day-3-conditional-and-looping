@@ -40,7 +40,11 @@ def parse_order(line):
     except ValueError:
         return None
 
+<<<<<<< Updated upstream
     if qty <= 0 and price <= 0:
+=======
+    if qty <= 0 or price <= 0:
+>>>>>>> Stashed changes
         return None
     return (customer, item, qty, price)
 
@@ -66,8 +70,16 @@ def load_orders(path):
 def total_per_customer(orders):
     """
     Kembalikan dictionary {pelanggan: total belanja}.
+<<<<<<< Updated upstream
     Total belanja = jumlah dari (jumlah * harga) semua pesanan pelanggan itu.
     """
+=======
+    Total belanja = jumlah dari (jumlah *) harga) semua pesanan pelanggan itu.
+    """
+    return new_func(orders)
+
+def new_func(orders):
+>>>>>>> Stashed changes
     totals = {}
     for customer, item, qty, price in orders:
         totals[customer] = qty * price

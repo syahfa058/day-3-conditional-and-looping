@@ -38,3 +38,5 @@ def count_ways(n, cache_path=CACHE_FILE):
     """
     # TODO
     pass
+
+#Minimal kuatin otak lah

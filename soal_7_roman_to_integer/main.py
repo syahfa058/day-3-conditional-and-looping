@@ -21,3 +21,8 @@ def roman_to_int(s):
     # TODO: gunakan ROMAN_VALUES di atas.
     #       Jangan membuat kamus baru atau menyalinnya di dalam fungsi ini.
     pass
+<<<<<<< Updated upstream
+=======
+# this is a change
+
+>>>>>>> Stashed changes
